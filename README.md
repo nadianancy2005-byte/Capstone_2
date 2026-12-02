@@ -19,7 +19,6 @@ I used Python in Jupyter Notebook to compare sales performance and find useful i
 
 - Python
 - Pandas
-- Matplotlib
 - Jupyter Notebook
 - GitHub
 
