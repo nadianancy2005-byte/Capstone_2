@@ -36,4 +36,6 @@ This project helped me practice using Python to organize, analyze, and visualize
 
 ## Project Video
 
-Video presentation link: To be added.
+## Capstone Video Presentation
+
+[Watch my Python Capstone Presentation]https://youtu.be/WkBbuQHY2BQ?si=ezUSMyCr2rdirfha
